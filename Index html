@@ -7,6 +7,28 @@
     <title>Moses | Data Analytics Portfolio</title>
 
     <style>
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+@media (max-width: 600px) {
+    nav a {
+        margin: 6px 8px;
+        font-size: 14px;
+    }
+
+    header {
+        padding: 40px 15px;
+    }
+
+    section {
+        margin: 15px;
+        padding: 20px;
+    }
+}
 nav {
     background: #0b2545;
     padding: 15px;
@@ -14,23 +36,24 @@ nav {
     position: sticky;
     top: 0;
 }
-
 nav a {
     color: white;
     text-decoration: none;
-    margin: 0 15px;
+    margin: 8px 12px;
     font-weight: bold;
+    display: inline-block;
 }
 
 nav a:hover {
     color: #38bdf8;
 }
         body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            background: #f4f7fb;
-            color: #263238;
-        }
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #eef2f7;
+    color: #263238;
+    line-height: 1.6;
+}
 
         header {
             background: #12345a;
@@ -77,6 +100,18 @@ nav a:hover {
             padding: 20px;
         }
     </style>
+footer {
+    background: #0b2545;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer a {
+    color: #38bdf8;
+    text-decoration: none;
+}
 </head>
 
 <body>
@@ -87,13 +122,32 @@ nav a:hover {
     <a href="#visualizations">Visualizations</a>
     <a href="#contact">Contact</a>
 </nav>
-
 <header>
-    <h1>Moses</h1>
-    <h2 style="color:white;">Data Analytics Portfolio</h2>
-    <p>Learning, Analysing and Turning Data into Insights.</p>
-</header>
+    <h1>Hello, I'm Moses 👋</h1><h2 style="color:white;">
+    Aspiring Data Analyst
+</h2>
 
+<p>
+    I transform raw data into meaningful insights
+    using Python, Pandas and data visualization.
+</p>
+
+<p>
+    Welcome to my Data Analytics Portfolio.
+</p>
+
+<a href="#projects" style="
+    display:inline-block;
+    background:#38bdf8;
+    color:#12345a;
+    padding:12px 25px;
+    border-radius:8px;
+    font-weight:bold;
+    margin-top:15px;">
+    Explore My Projects
+</a>
+
+</header>
 <section id="about">
     <h2>About Me</h2>
     <p>
@@ -103,7 +157,45 @@ nav a:hover {
         and presenting useful insights.
     </p>
 </section>
+section h2 {
+    color: #0b2545;
+    border-bottom: 3px solid #38bdf8;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+section {
+    background: white;
+    margin: 25px auto;
+    padding: 30px;
+    max-width: 1000px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+#skills ul {
+    padding-left: 25px;
+}
 
+#skills li {
+    background: #eef6ff;
+    margin: 10px 0;
+    padding: 12px;
+    border-left: 4px solid #38bdf8;
+    border-radius: 6px;
+}
+
+#projects p {
+    background: #f4f7fb;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 8px;
+    border-left: 4px solid #0b2545;
+    transition: 0.3s;
+}
+
+#projects p:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 12px rgba(0,0,0,0.12);
+}
 <section id="skills">
     <h2>My Skills</h2>
     <ul>
