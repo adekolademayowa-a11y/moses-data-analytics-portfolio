@@ -7,6 +7,24 @@
     <title>Moses | Data Analytics Portfolio</title>
 
     <style>
+nav {
+    background: #0b2545;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
         body {
             font-family: Arial, sans-serif;
             margin: 0;
@@ -62,6 +80,13 @@
 </head>
 
 <body>
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#visualizations">Visualizations</a>
+    <a href="#contact">Contact</a>
+</nav>
 
 <header>
     <h1>Moses</h1>
@@ -69,7 +94,7 @@
     <p>Learning, Analysing and Turning Data into Insights.</p>
 </header>
 
-<section>
+<section id="about">
     <h2>About Me</h2>
     <p>
         I am Moses, a Computer Engineering student
@@ -79,7 +104,7 @@
     </p>
 </section>
 
-<section>
+<section id="skills">
     <h2>My Skills</h2>
     <ul>
         <li>Python</li>
@@ -92,7 +117,7 @@
     </ul>
 </section>
 
-<section>
+<section id="projects">
     <h2>My Projects</h2>
 
     <h3>1. Machine Readings Data Cleaning</h3>
@@ -108,7 +133,7 @@
     </p>
 </section>
 
-<section>
+<section id="visualizations">
     <h2>My Data Visualizations</h2>
 
     <div class="chart">
@@ -157,7 +182,7 @@
         </a>
     </p>
 </section>
-<section>
+<section id="contact">
     <h2>Connect With Me</h2>
 
     <p>
