@@ -157,7 +157,20 @@
         </a>
     </p>
 </section>
+<section>
+    <h2>Connect With Me</h2>
 
+    <p>
+        Explore my projects and learning journey on GitHub.
+    </p>
+
+    <p>
+        <a href="https://github.com/adekolademayowa-a11y"
+           target="_blank">
+            Visit My GitHub Profile
+        </a>
+    </p>
+</section>
 <footer>
     <p>© 2026 Moses | Data Analytics Portfolio</p>
 </footer>
