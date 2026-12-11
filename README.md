@@ -72,27 +72,26 @@ Here are some visualizations from my Sports Data Analysis project.
 
 1. Goals Scored by Each Team
 
-"Goals by Team" (visualizations/01_goals_by_team.png)
+![Goals by Team](01_goals_by_team.png)
 
 2. Distribution of Match Results
 
-"Match Results" (visualizations/02_match_result_distribution.png)
+![Match Results](02_match_result_distribution.png)
 
 3. Goals Scored Over Time
-
-"Goals Over Time" (visualizations/03_goals_over_time.png)
+![Goals Over Time](03_goals_over_time.png)
 
 4. Possession Percentage Distribution
 
-"Possession Histogram" (visualizations/04_possession_histogram.png)
+![Possession Histogram](04_possession_histogram.png)
 
 5. Possession vs Goals Scored
 
-"Possession vs Goals" (visualizations/05_possession_vs_goals.png)
+![Possession vs Goals](05_possession_vs_goals.png)
 
 6. Team Performance Comparison
 
-"Styled Team Goals" (visualizations/06_styled_team_goals.png)
+![Styled Team Goals](06_styled_team_goals.png)
 
 📁 Project Documents
 
