@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Moses | Data Analytics Portfolio</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f7fb;
+            color: #263238;
+        }
+
+        header {
+            background: #12345a;
+            color: white;
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        header h1 {
+            font-size: 35px;
+        }
+
+        section {
+            max-width: 950px;
+            margin: 30px auto;
+            padding: 25px;
+            background: white;
+            border-radius: 12px;
+        }
+
+        h2 {
+            color: #12345a;
+        }
+
+        .chart {
+            margin: 25px 0;
+        }
+
+        .chart img {
+            width: 100%;
+            max-width: 750px;
+            border-radius: 8px;
+        }
+
+        a {
+            color: #0877c9;
+            text-decoration: none;
+        }
+
+        footer {
+            background: #12345a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Moses</h1>
+    <h2 style="color:white;">Data Analytics Portfolio</h2>
+    <p>Learning, Analysing and Turning Data into Insights.</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>
+        I am Moses, a Computer Engineering student
+        developing my skills in Data Analytics.
+        I enjoy working with data, discovering patterns
+        and presenting useful insights.
+    </p>
+</section>
+
+<section>
+    <h2>My Skills</h2>
+    <ul>
+        <li>Python</li>
+        <li>Pandas</li>
+        <li>Matplotlib</li>
+        <li>Data Cleaning</li>
+        <li>Data Analysis</li>
+        <li>Data Visualization</li>
+        <li>Jupyter Notebook</li>
+    </ul>
+</section>
+
+<section>
+    <h2>My Projects</h2>
+
+    <h3>1. Machine Readings Data Cleaning</h3>
+    <p>
+        Cleaning machine readings data, handling missing
+        values, identifying duplicates and correcting data types.
+    </p>
+
+    <h3>2. Sports Data Analysis</h3>
+    <p>
+        Analysing sports match data, identifying unusual values
+        and creating visualizations to understand team performance.
+    </p>
+</section>
+
+<section>
+    <h2>My Data Visualizations</h2>
+
+    <div class="chart">
+        <h3>Goals Scored by Each Team</h3>
+        <img src="01_goals_by_team.png" alt="Goals by Team">
+    </div>
+
+    <div class="chart">
+        <h3>Distribution of Match Results</h3>
+        <img src="02_match_result_distribution.png" alt="Match Results">
+    </div>
+
+    <div class="chart">
+        <h3>Goals Scored Over Time</h3>
+        <img src="03_goals_over_time.png" alt="Goals Over Time">
+    </div>
+
+    <div class="chart">
+        <h3>Possession Percentage Distribution</h3>
+        <img src="04_possession_histogram.png" alt="Possession Histogram">
+    </div>
+
+    <div class="chart">
+        <h3>Possession vs Goals Scored</h3>
+        <img src="05_possession_vs_goals.png" alt="Possession vs Goals">
+    </div>
+
+    <div class="chart">
+        <h3>Team Performance Comparison</h3>
+        <img src="06_styled_team_goals.png" alt="Team Performance">
+    </div>
+</section>
+
+<section>
+    <h2>My Portfolio Documents</h2>
+
+    <p>
+        <a href="Moses_Data_Analytics_Portfolio_Updated.pdf">
+            View My PDF Portfolio
+        </a>
+    </p>
+
+    <p>
+        <a href="Moses_Data_Analytics_Portfolio_Updated.docx">
+            View My Word Portfolio
+        </a>
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Moses | Data Analytics Portfolio</p>
+</footer>
+
+</body>
+</html>
